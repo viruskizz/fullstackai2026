@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progressbar</title>
+    <style>
+        :root {
+            --primary-color: royalblue;
+            --background-color: rgb(173, 186, 224);
+        }
+        @keyframes loading {
+            from {
+                width: 0px;
+            }
+            to {
+                width: 100%;
+            }
+        }
+        @keyframes spin {
+            from {
+                width: 100%;
+                background: linear-gradient(to right, #9da2ff 8%, #3740ff 23%, #9da2ff 33%);
+                background-position: 0em 0;
+            }
+            to {
+                width: 100%;
+                background: linear-gradient(to right, #9da2ff 8%, #3740ff 23%, #9da2ff 33%);
+                background-position: 50em 0;
+            }
+        }
+        .progressbar {
+            border-radius: 12px;
+            background-color: var(--background-color);
+            height: 30px;
+            width: 200px;
+            margin: 10px;
+        }
+        .bar {
+            border-radius: 12px;
+            background-color: var(--primary-color);
+            width: 100%;
+            height: 100%;
+            animation: loading 10s linear infinite;
+        }
+        .spin {
+            border-radius: 12px;
+            width: 100%;
+            height: 100%;
+            animation: spin 10s linear infinite;
+        }
+    </style>
+</head>
+<body>
+    <h1>ProgressBar</h1>
+    <div class="progressbar">
+        <div class="bar"></div>
+    </div>
+    <div class="progressbar">
+        <div class="spin"></div>
+    </div>
+</body>
+</html>

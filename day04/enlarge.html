@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enlarge</title>
+    <style>
+        @keyframes larger {
+            from {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(0.5) translate(0, 0);
+            }
+            to {
+                transform: scale(2) rotateZ(180deg) translate(-25%, -25%);
+            }
+        }
+        img {
+            width: 180px;
+            height: 180px;
+            transition: 5s;
+        }
+        .large:hover {
+            transform: scale(2) rotateZ(180deg) translate(-25%, -25%);
+        }
+        .animate:hover {
+            /* animation-name: larger;
+            animation-duration: 5s; */
+            animation: larger 5s;
+        }
+        
+    </style>
+</head>
+<body>
+    <img class="large" src="./images/ffviii-icon.png" alt="icon">
+    <img class="animate" src="./images/ffi-icon.png" alt="icon">
+</body>
+</html>
