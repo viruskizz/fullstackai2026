@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Background</title>
+</head>
+<body id="body">
+    <h1>Hello</h1>
+    <button onclick="toggleColor()">Toggle Me</button>
+    <button onclick="randomColor()">Random Me</button>
+    <script>
+        /*
+         * ทำปุ่มกดเพื่อเปลี่ยนสีพื้นหลัง
+         * basic: เปลี่ยนได้ 2 สีไปมา เช่น เหลือง-ฟ้า
+         * intermediat: เปลี่ยนได้ 5 สีแบบสุ่ม
+         */
+        let isClicked = false;
+        function toggleColor() {
+            const doc = document.getElementById('body')
+            const color = isClicked ? 'yellow' : 'skyblue'
+            doc.style.backgroundColor = color;
+            isClicked = !isClicked;
+        }
+        const colors = [
+            'salmon',
+            'Lime',
+            'Khaki',
+            'DeepPink',
+            'Lavender'
+        ]
+        function randomColor() {
+            const doc = document.getElementById('body')
+            const colorIndex = Math.round(Math.random() * 4)
+            const color = colors[colorIndex];
+            doc.style.backgroundColor = color;
+        }
+    </script>
+</body>
+</html>

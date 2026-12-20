@@ -17,13 +17,6 @@ populars = populars.sort((a, b) => b.rt_score - a.rt_score)
 populars.forEach(p => {
     console.log(p.title, p.rt_score, p.release_date)
 })
-// const output = populars.map(p => {
-//     return {
-//         title: p.title,
-//         rt_score: p.rt_score,
-//         release_date: p.release_date
-//     }
-// })
 const output = populars.map(p => ({
     title: p.title,
     rt_score: p.rt_score,

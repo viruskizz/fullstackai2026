@@ -1,4 +1,5 @@
 // contain same type
+let intial = [];
 const fruits = ['apple', 'banana', 'orange'];
 
 // Bad practice
@@ -17,8 +18,8 @@ console.log('size:', fruits.length)
 console.log('last index:', fruits[fruits.length - 1])
 fruits[0] = 'mongo'
 console.log(fruits)
-fruits.unshift('lemon')
 fruits.push('grape')
+fruits.unshift('lemon')
 console.log('add new element: ', fruits)
 fruits.shift()
 fruits.pop()

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timer</title>
+    <style>
+        .panel {
+            background-color: azure;
+            width: 300px;
+            height: 200px;
+            border-radius: 12px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+            align-items: center;
+        }
+        .panel .timer {
+            color: navy;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 100%;
+            width: 120px;
+            height: 120px;
+            border: 1px solid navy;
+            position: relative;
+        }
+        .panel .ball {
+            width: 10px;
+            height: 10px;
+            background-color: navy;
+            border-radius: 100%;
+            position: absolute;
+            left: 115px;
+            top: 55px;
+        }
+        .panel .button-group {
+            height: 20%;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        button {
+            padding: 8px 16px;
+            width: 100px;
+            border-radius: 8px;
+            background-color: cornflowerblue;
+            border: 1px solid white;
+            color: snow
+        }
+        play {
+            width: 100%;
+        }
+        button:hover {
+            cursor: pointer;
+            outline: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="panel">
+        <div class="timer">
+            <div id="ball" class="ball"></div>
+            <span id="time">0.00</span>
+        </div>
+        <div class="button-group">
+            <div class="button-group" id="button-group">
+                <button id="toggle-button" onclick="toggle()">PLAY</button>
+                <button id="reset-button" onclick="reset()">RESET</button>
+            </div>
+        </div>
+    </div>
+    <script src="./js/timer.js"></script>
+</body>
+</html>
